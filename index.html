@@ -441,7 +441,7 @@ nav a:hover,nav a.act{color:var(--red);border-color:var(--red)}
 .hero .stick{position:sticky;top:0;height:100vh;overflow:hidden}
 .hcard{position:absolute;top:84px;left:16px;right:16px;bottom:16px;border-radius:32px;overflow:hidden;background:#0A0B0D}
 .hmedia{position:absolute;inset:0;overflow:hidden}
-.hmedia .img{position:absolute;inset:-4%;background:#111 url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxresdefault.jpg') center/cover;animation:kb 22s ease-in-out infinite alternate}
+.hmedia .img{position:absolute;inset:-4%;background:#111 url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxres1.jpg') center/cover;animation:kb 22s ease-in-out infinite alternate}
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-1.5%,1%)}}
 .hmedia iframe{position:absolute;top:50%;left:50%;width:100vw;height:56.25vw;min-height:100vh;min-width:177.78vh;transform:translate(-50%,-50%);border:0;pointer-events:none}
 .hshade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,9,11,.88) 0%,rgba(8,9,11,.2) 52%,rgba(8,9,11,.45) 100%)}
@@ -528,7 +528,7 @@ nav a:hover,nav a.act{color:var(--red);border-color:var(--red)}
 .tal{height:360vh;position:relative;background:#070809}
 .tal .stick{position:sticky;top:0;height:100vh;overflow:hidden}
 .xbox{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:320px;height:360px;border-radius:30px;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.7);will-change:width,height}
-.xbox .xi{position:absolute;inset:0;background:#111 url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxresdefault.jpg') center/cover}
+.xbox .xi{position:absolute;inset:0;background:#111 url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxres2.jpg') center/cover}
 .xbox .xs{position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,8,9,.92) 0%,rgba(7,8,9,.25) 55%,rgba(7,8,9,.45) 100%);opacity:.15}
 .tt1{position:absolute;z-index:3;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;pointer-events:none;padding:0 20px}
 .tt1 span{font-size:clamp(40px,8.6vw,150px);font-weight:900;letter-spacing:-.05em;line-height:1.08;text-shadow:0 10px 50px rgba(0,0,0,.6)}
@@ -598,6 +598,91 @@ footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#1
 .rcard .h-l{font-size:clamp(30px,3.4vw,50px)}
 @media (max-width:1240px){.ind{display:none}}
 
+.hdtl{display:inline-flex;align-items:center;gap:8px;background:var(--red);border:0;color:#fff;font-size:12.5px;font-weight:700;padding:8px 14px 8px 12px;border-radius:30px;white-space:nowrap;box-shadow:0 6px 18px rgba(221,51,51,.35);transition:.2s}
+.hdtl:hover{background:var(--red2);transform:translateY(-1px)}
+.hdtl i{width:0;height:0;border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent}
+@media (max-width:1320px){.hr .pq{display:none}}
+@media (max-width:900px){.hdtl{padding:7px 11px;font-size:11.5px}}
+/* ===== PROJECT TAL SPOTLIGHT ===== */
+.chap{display:grid;grid-template-columns:1fr 120px 1fr;align-items:stretch;margin-top:40px}
+.chap .cc{background:#111316;border:1px solid var(--line);border-radius:24px;padding:26px 28px}
+.chap .cc.me{background:linear-gradient(160deg,rgba(221,51,51,.25),#111316 70%);border-color:rgba(221,51,51,.45)}
+.chap .k{font-family:var(--en);font-size:11.5px;letter-spacing:.22em;color:var(--muted);font-weight:700}
+.chap .cc.me .k{color:#FF8A8A}
+.chap b{display:block;font-size:24px;font-weight:900;margin-top:8px;letter-spacing:-.02em}
+.chap p{font-size:14.5px;color:var(--sub);margin-top:8px;line-height:1.65}
+.chap .ca{display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:34px;color:var(--red);font-weight:900}
+.chap .ca small{font-family:var(--ko);font-size:11.5px;letter-spacing:.02em;color:var(--muted);margin-top:6px;font-weight:700}
+@media (max-width:900px){.chap{grid-template-columns:1fr}.chap .ca{padding:10px 0;transform:rotate(90deg)}}
+
+.talx{background:#070809;padding:150px 0 170px;position:relative;overflow:hidden}
+.talx::before{content:"";position:absolute;left:50%;top:-200px;width:1400px;height:700px;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(221,51,51,.16),rgba(221,51,51,0) 65%);pointer-events:none}
+.talx .wrap{position:relative}
+.tx-head{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:end}
+.tx-head .h-l{font-size:clamp(34px,4.6vw,66px)}
+.tx-head .sub{margin-top:0}
+.tvid{position:relative;margin-top:60px;border-radius:34px;overflow:hidden;aspect-ratio:16/8.6;background:#000 url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxresdefault.jpg') center/cover;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 50px 120px rgba(0,0,0,.7)}
+.tvid iframe{position:absolute;top:50%;left:50%;width:100%;height:100%;transform:translate(-50%,-50%) scale(1.22);border:0;pointer-events:none}
+.tvid::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.86) 0%,rgba(0,0,0,.1) 48%,rgba(0,0,0,.35) 100%);pointer-events:none}
+.tvid .badge{position:absolute;z-index:2;top:24px;right:24px;font-family:var(--en);font-size:12px;letter-spacing:.2em;font-weight:700;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.25);border-radius:30px;padding:8px 14px}
+.tvid .live{position:absolute;z-index:2;top:24px;left:24px;display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);border-radius:30px;padding:8px 14px}
+.tvid .live i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.tvid .cap{position:absolute;z-index:2;left:40px;right:40px;bottom:34px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
+.tvid .cap .k{font-family:var(--en);font-size:12px;letter-spacing:.26em;color:#FF8A8A;font-weight:700}
+.tvid .cap h3{font-size:clamp(24px,2.8vw,40px);font-weight:900;line-height:1.25;letter-spacing:-.03em;margin-top:8px}
+.tvid .cap p{color:#D4D6DA;font-size:15px;margin-top:8px}
+.tvid .cta{display:flex;gap:10px;flex-wrap:wrap}
+.hooks{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:110px}
+.hook{background:#111316;border:1px solid var(--line);border-radius:26px;overflow:hidden;transition:transform .3s,border-color .3s}
+.hook:hover{transform:translateY(-6px);border-color:rgba(221,51,51,.45)}
+.hook .im{aspect-ratio:16/10;background:#000 center/cover;position:relative}
+.hook .im::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#111316 0%,rgba(17,19,22,0) 55%)}
+.hook .bd{padding:0 26px 28px;margin-top:-34px;position:relative}
+.hook .n{font-family:var(--en);font-weight:700;font-size:13px;letter-spacing:.2em;color:var(--red)}
+.hook h4{font-size:22px;font-weight:900;letter-spacing:-.02em;margin-top:8px;line-height:1.35}
+.hook p{font-size:14.5px;color:var(--sub);margin-top:10px;line-height:1.7}
+.hookh{margin-top:120px}
+.hookh .h-l{font-size:clamp(28px,3.4vw,46px)}
+.tname{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center;margin-top:130px;border-top:1px solid var(--line);padding-top:90px}
+.tname .glyph{font-size:clamp(150px,19vw,280px);font-weight:900;line-height:.9;letter-spacing:-.06em;background:linear-gradient(170deg,#fff 30%,#DD3333 120%);-webkit-background-clip:text;background-clip:text;color:transparent;text-align:center}
+.tname .gsub{font-family:var(--en);font-size:15px;letter-spacing:.5em;color:#9A9EA5;margin-top:18px;font-weight:700}
+.tname h3{font-size:clamp(26px,2.8vw,40px);font-weight:900;line-height:1.35;letter-spacing:-.03em}
+.tname p{color:var(--sub);font-size:16px;line-height:1.8;margin-top:16px}
+.tname p b{color:#fff;font-weight:700}
+.tname blockquote{margin-top:26px;border-left:3px solid var(--red);padding:6px 0 6px 20px;font-size:16.5px;line-height:1.75;color:#E6E7EA}
+.tname blockquote small{display:block;color:var(--muted);font-size:13px;margin-top:8px}
+.tstats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:120px}
+.tst{background:#111316;border:1px solid var(--line);border-radius:24px;padding:30px 26px}
+.tst b{display:block;font-size:clamp(34px,3.6vw,52px);font-weight:900;letter-spacing:-.03em;line-height:1.1}
+.tst b small{font-size:.42em;margin-left:3px}
+.tst .k{font-size:15px;font-weight:700;margin-top:10px}
+.tst .s{font-size:12.5px;color:var(--muted);margin-top:4px}
+.tst.r{background:linear-gradient(160deg,rgba(221,51,51,.25),#111316 70%);border-color:rgba(221,51,51,.4)}
+.presswall{margin-top:120px}
+.pw{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.pwc{display:block;background:#111316;border:1px solid var(--line);border-radius:22px;padding:24px 24px 22px;transition:.25s}
+.pwc:hover{border-color:#fff;transform:translateY(-4px)}
+.pwc .o{font-family:var(--en);font-weight:700;font-size:15px;letter-spacing:.06em;display:flex;justify-content:space-between}
+.pwc .o span{color:var(--muted);font-weight:600;font-size:12px;letter-spacing:.1em}
+.pwc .t{font-size:15.5px;line-height:1.55;color:#E6E7EA;margin-top:14px;font-family:var(--en),var(--ko)}
+.pwc .go{font-size:12.5px;color:#FF8A8A;margin-top:14px;font-weight:700}
+.road2{margin-top:120px}
+.rd{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;position:relative}
+.rd::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:linear-gradient(90deg,var(--red),rgba(221,51,51,.25))}
+.rd>div{position:relative;padding:34px 22px 0 0}
+.rd>div::before{content:"";position:absolute;left:0;top:2px;width:16px;height:16px;border-radius:50%;background:#070809;border:3px solid var(--red)}
+.rd>div.now::before{background:var(--red);box-shadow:0 0 0 6px rgba(221,51,51,.25)}
+.rd .y{font-family:var(--en);font-weight:700;font-size:22px;color:#fff}
+.rd b{display:block;font-size:16px;margin-top:8px;line-height:1.45}
+.rd p{font-size:13.5px;color:var(--sub);margin-top:6px;line-height:1.6}
+.tcta{margin-top:110px;border-radius:32px;padding:56px clamp(28px,5vw,64px);background:linear-gradient(120deg,#1b1012,#2a1418 45%,#111316);border:1px solid rgba(221,51,51,.35);display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.tcta h3{font-size:clamp(26px,2.8vw,40px);font-weight:900;letter-spacing:-.03em;line-height:1.3}
+.tcta p{color:var(--sub);margin-top:10px}
+.tsrc{margin-top:30px;font-size:12px;color:var(--muted);line-height:1.7}
+.tsrc a{color:var(--sub);border-bottom:1px solid var(--line2)}
+@media (max-width:900px){.tx-head,.tname{grid-template-columns:1fr}.hooks,.pw{grid-template-columns:1fr}.tstats{grid-template-columns:1fr 1fr}.rd{grid-template-columns:1fr 1fr;row-gap:30px}.rd::before{display:none}.tvid{aspect-ratio:4/5}.tvid .cap{left:22px;right:22px}}
+
 </style>
 </head>
 <body class="review">
@@ -631,8 +716,8 @@ footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#1
       <li><a href="#media">MEDIA</a></li>
       <li><a href="#extracontact">CONTACT</a></li>
     </ul></nav>
-    <div class="hr">
-      <a class="pq rel" href="#extracontact"><span class="pin" data-n="10" style="left:-40px;top:-6px"><span class="tip">문의 창구</span>10</span>보도·취재 문의 <b>press@madngine.com</b></a>
+    <div class="hr"><button class="hdtl" onclick="playV('MaHm2UjbxzY')"><i></i>프로젝트 탈 트레일러</button>
+      <a class="pq rel" href="#extracontact">보도·취재 문의 <b>press@madngine.com</b></a>
       <div class="lang rel"><span class="pin" data-n="12" style="left:-40px;top:-4px"><span class="tip">글로벌·영문 페이지</span>12</span><button class="on" data-l="ko">KO</button><button data-l="en">EN</button></div>
     </div>
   </div>
@@ -650,7 +735,7 @@ footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#1
       <div class="ht2" id="ht2">
         <div class="mk">MADNGINE</div>
         <p data-i="h2">2020년 설립된 RPG 전문 개발사<br>위메이드맥스의 자회사입니다</p>
-        <div class="tags"><span>‘나이트 크로우’ 개발</span><span>‘프로젝트 탈’ 개발 중</span><span>임직원 약 450명</span></div>
+        <div class="tags"><span>‘나이트 크로우’ 개발</span><span>조선 판타지 ‘프로젝트 탈’ 개발 중</span><span>임직원 약 450명</span></div>
         <div class="btns c"><button class="btn w" onclick="playV('MaHm2UjbxzY')">▶ 프로젝트 탈 트레일러</button><a class="btn" href="#press">보도자료</a></div>
       </div>
       <div class="cue" id="cue">SCROLL<i></i></div>
@@ -765,7 +850,7 @@ footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#1
         <h2 data-i="nch">1,400만 명이 함께한<br>나이트 크로우</h2>
         <p data-i="ncp">위메이드가 서비스하고 매드엔진이 개발한 MMORPG ‘나이트 크로우’는 중세 유럽을 배경으로 플레이어의 성장을 기록해 나가는 게임입니다. 언리얼 엔진 5 기반으로 모바일과 PC에서 함께 즐길 수 있습니다.</p>
         <div class="ncstat"><div><b>1,400<small>만 명</small></b><span>누적 이용자 · 2026.04</span></div><div><b>7,500<small>억 원</small></b><span>누적 매출(약) · 2026.04</span></div><div><b>170<small>개국</small></b><span>글로벌 서비스 · 9개 언어</span></div></div>
-        <div class="btns"><button class="btn w" onclick="playV('hbT31f0rpXM')">▶ 업데이트 영상</button><a class="btn" href="#press" onclick="fN('nc')">관련 보도자료</a></div>
+        <div class="btns"><button class="btn w" onclick="playV('hbT31f0rpXM')">▶ 영상</button><a class="btn redb" href="https://www.nightcrows.co.kr/help/download" target="_blank">PC·모바일 다운로드 ↗</a><a class="btn" href="#press" onclick="fN('nc')">보도자료</a></div>
       </div>
       <div class="dev" id="ncdev"><div class="scr" onclick="playV('hbT31f0rpXM')"><button class="play" aria-label="나이트 크로우 영상 재생"></button><span class="lab">NIGHT CROWS · MOBILE &amp; PC</span></div><i class="cam"></i></div>
     </div>
@@ -793,7 +878,7 @@ footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#1
           <div class="gi" data-g="1">
             <div class="t">프로젝트 탈 <small>PROJECT TAL</small><span class="st">개발 중</span></div>
             <div class="bd">
-              <p>한국 전통 탈과 신화·민속을 재해석한 세계를 탐험하는 싱글 플레이 오픈월드 액션 RPG. 개성 있는 동료 캐릭터와 함께 싸우고 성장합니다.</p>
+              <p>가상의 조선을 무대로, 한국 전통 탈과 수백 년 이어진 신화·설화를 재해석한 싱글 플레이 오픈월드 액션 RPG. 귀물로 뒤덮인 땅을 개성 있는 동료들과 함께 누빕니다.</p>
               <div class="specs"><div><span>PLATFORM</span>PC · 콘솔</div><div><span>RELEASE</span>2027년 목표</div><div><span>ENGINE</span>언리얼 엔진 5</div><div><span>TRAILER</span>누적 조회 200만 회 (2026.01)</div></div>
               <div class="gl"><a href="javascript:void(0)" onclick="playV('MaHm2UjbxzY')">공식 트레일러</a><a href="#press" onclick="fN('tal')">관련 보도자료</a></div>
             </div>
@@ -818,7 +903,7 @@ footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#1
       <div>
         <div class="gmedia" id="gmedia">
           <div class="gm on" style="background-image:url('https://i.ytimg.com/vi/hbT31f0rpXM/maxresdefault.jpg')"><img class="lg" src="https://www.madngine.com/webdev2022/wp-content/uploads/2022/11/NIGHT_CROWS_logo.png" alt="나이트 크로우" onerror="this.outerHTML='<div class=tx>NIGHT CROWS</div>'"><button class="play" onclick="playV('hbT31f0rpXM')" aria-label="영상 재생"></button></div>
-          <div class="gm" style="background-image:url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxresdefault.jpg')"><img class="lg" src="https://www.madngine.com/webdev2022/wp-content/uploads/2025/11/TAL_BI_png_White_251016.png" alt="프로젝트 탈" onerror="this.outerHTML='<div class=tx>PROJECT TAL</div>'"><button class="play" onclick="playV('MaHm2UjbxzY')" aria-label="영상 재생"></button></div>
+          <div class="gm" style="background-image:url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxres2.jpg')"><img class="lg" src="https://www.madngine.com/webdev2022/wp-content/uploads/2025/11/TAL_BI_png_White_251016.png" alt="프로젝트 탈" onerror="this.outerHTML='<div class=tx>PROJECT TAL</div>'"><button class="play" onclick="playV('MaHm2UjbxzY')" aria-label="영상 재생"></button></div>
           <div class="gm ncw"><div class="tx">NIGHT CROWS W<small>ONE WORLD · GLOBAL ONE-BUILD</small></div></div>
           <div class="gm mo"><div class="tx">PROJECT MO<small>MONO STUDIO · 2027 REVEAL</small></div></div>
         </div>
@@ -834,13 +919,101 @@ footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#1
 <section class="tal" id="tal">
   <div class="stick">
     <div class="xbox" id="xbox"><div class="xi"></div><div class="xs" id="xs"></div></div>
-    <div class="tt1" id="tt1"><span data-i="tt1">나이트 크로우 다음은,</span></div>
+    <div class="tt1" id="tt1"><span data-i="tt1">중세 유럽을 지나,</span></div>
     <div class="tt2" id="tt2">
       <img class="bi" src="https://www.madngine.com/webdev2022/wp-content/uploads/2025/11/TAL_BI_png_White_251016.png" alt="프로젝트 탈" onerror="this.style.display='none'">
-      <h2 data-i="talh">한국 신화를 오픈월드로,<br>프로젝트 탈</h2>
-      <div class="tchips"><span>PC · 콘솔</span><span>2027년 글로벌 출시 목표</span><span>싱글 플레이 오픈월드 액션 RPG</span><span>첫 트레일러 누적 조회 200만 회 · 2026.01</span></div>
+      <h2 data-i="talh">탈을 쓴 조선 판타지가<br>나타났다</h2>
+      <div class="tchips"><span>가상의 조선 · 한국 전통 탈과 설화</span><span>PC · 콘솔</span><span>2027년 글로벌 출시 목표</span><span>첫 트레일러 누적 조회 200만 회</span></div>
       <div class="btns c"><button class="btn w" onclick="playV('MaHm2UjbxzY')">▶ 공식 트레일러 보기</button><a class="btn" href="#press" onclick="fN('tal')">관련 보도자료</a></div>
     </div>
+  </div>
+</section>
+
+<!-- ============ PROJECT TAL SPOTLIGHT ============ -->
+<section class="talx" id="talx">
+  <div class="wrap">
+    <div class="tx-head">
+      <div>
+        <div class="lbl rv">PROJECT TAL · PC &amp; CONSOLE · 2027</div>
+        <h2 class="h-l rv d1" style="margin-top:14px">진짜 한국 판타지가<br>나타났다</h2>
+      </div>
+      <p class="sub rv d2">한국 전통 탈과 수백 년 이어진 신화·설화를 현대적으로 재해석한 싱글 플레이 오픈월드 액션 RPG. 위메이드맥스의 첫 AAA 타이틀로, 2027년 PC·콘솔 글로벌 출시를 목표로 개발하고 있습니다.</p>
+    </div>
+
+    <div class="tvid rv zoom" id="tvid">
+      <span class="live"><i></i>OFFICIAL TRAILER</span>
+      <span class="badge">2027 · PC · CONSOLE</span>
+      <div class="cap">
+        <div>
+          <div class="k">PROJECT TAL — ANNOUNCEMENT &amp; GAMEPLAY TRAILER</div>
+          <h3>공개 3일 만에 조회 100만 회</h3>
+          <p>탈을 쓴 거대한 괴물, 귀물로 뒤덮인 조선, 함께 싸우는 동료들</p>
+        </div>
+        <div class="cta"><button class="btn w" onclick="playV('MaHm2UjbxzY')">▶ 소리 켜고 처음부터 보기</button><a class="btn" href="https://www.youtube.com/@ProjectTAL_Official" target="_blank">공식 유튜브 ↗</a></div>
+      </div>
+    </div>
+
+
+    <div class="chap rv">
+      <div class="cc"><span class="k">2023 · NOW</span><b>나이트 크로우</b><p>중세 유럽을 무대로 한 MMORPG<br>모바일 · PC · 누적 이용자 1,400만 명</p></div>
+      <div class="ca">→<small>유럽에서 조선으로</small></div>
+      <div class="cc me"><span class="k">2027 · NEXT</span><b>프로젝트 탈</b><p>한국의 탈과 설화로 만든 조선 판타지 오픈월드<br>PC · 콘솔 싱글 플레이 AAA</p></div>
+    </div>
+    <div class="hookh center">
+      <div class="lbl rv">WHY TAL</div>
+      <h3 class="h-l rv d1" style="margin-top:12px">게임을 잘 몰라도 끌리는 세 가지</h3>
+    </div>
+    <div class="hooks" style="margin-top:50px">
+      <div class="hook rv"><div class="im" style="background-image:url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxres2.jpg')"></div><div class="bd"><div class="n">01 · WORLD</div><h4>탈을 쓴 귀물,<br>가상의 조선</h4><p>한국 전통 탈과 수백 년 이어진 신화·설화를 판타지로 다시 그렸습니다. 정체를 알 수 없는 귀물로 뒤덮인 가상의 조선을 실사풍 그래픽으로 만납니다.</p></div></div>
+      <div class="hook rv d1"><div class="im" style="background-image:url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxres1.jpg')"></div><div class="bd"><div class="n">02 · ACTION</div><h4>거대한 탈 괴물 위로<br>뛰어오르는 전투</h4><p>거대 몬스터에 올라타 일격을 가하는 클라이밍 액션, 약점을 노려 흐름을 바꾸는 공략, 전술적 반격과 스킬 콤보가 이어집니다.</p></div></div>
+      <div class="hook rv d2"><div class="im" style="background-image:url('https://i.ytimg.com/vi/MaHm2UjbxzY/maxresdefault.jpg')"></div><div class="bd"><div class="n">03 · COMPANIONS</div><h4>혼자 싸우지 않는<br>모험</h4><p>방어·지원·근거리·원거리·마법까지 성격과 능력이 다른 동료들이 플레이어의 전투 방식에 맞춰 함께 싸웁니다. 떨어지는 동료를 받아내고, 마법 방벽으로 서로를 지킵니다.</p></div></div>
+    </div>
+
+    <div class="tname">
+      <div class="rv" style="text-align:center"><div class="glyph">탈</div><div class="gsub">TAL · 탈</div></div>
+      <div class="rv d1">
+        <div class="lbl">THE NAME</div>
+        <h3 style="margin-top:12px">가면이자, 각성의 여정</h3>
+        <p><b>‘탈(TAL)’</b>은 전통 가면을 뜻하는 동시에, 주어진 운명과 억압된 세계에서 벗어나려는 변화와 각성의 여정을 상징합니다. 2025년 5월 처음 공개될 때의 이름은 <b>‘탈: 디 아케인 랜드(TAL: The Arcane Land)’</b>. 마법과 금기가 중심이 되는 미지의 대륙을 뜻합니다.</p>
+        <blockquote>“소울라이크와는 차별화된 액션 RPG 고유의 전투 감성과 오픈월드 기반의 자유로운 플레이를 결합해 보다 폭넓은 유저층이 몰입할 수 있는 게임 경험을 제공하는 것이 목표”<small>손면석 위메이드맥스 대표 · 2025.05</small></blockquote>
+      </div>
+    </div>
+
+    <div class="tstats">
+      <div class="tst r rv"><b><span data-count="100" data-plain="1">0</span><small>만 회</small></b><div class="k">첫 트레일러 조회</div><div class="s">공개 3일 만 · PlayStation 채널 · 2025.10</div></div>
+      <div class="tst rv d1"><b><span data-count="5" data-plain="1">0</span><small>만+</small></b><div class="k">‘좋아요’ 합산</div><div class="s">공개 3일 기준 · 2025.10</div></div>
+      <div class="tst rv d2"><b><span data-count="200" data-plain="1">0</span><small>만 회</small></b><div class="k">누적 조회</div><div class="s">유튜브 · PlayStation · IGN 합산 · 2025.12</div></div>
+      <div class="tst rv d3"><b><span data-count="2027" data-plain="1">0</span></b><div class="k">글로벌 출시 목표</div><div class="s">PC · 콘솔 · 싱글 플레이</div></div>
+    </div>
+
+    <div class="presswall">
+      <div class="center"><div class="lbl rv">GLOBAL PRESS</div><h3 class="h-l rv d1" style="margin-top:12px;font-size:clamp(28px,3.4vw,46px)">해외 게임 매체가 먼저 주목했습니다</h3></div>
+      <div class="pw">
+        <a class="pwc rv" href="https://www.pcgamer.com/games/rpg/project-tal-follows-in-the-footsteps-of-black-myth-wukong-but-this-action-rpg-will-explore-korean-mythology" target="_blank"><div class="o">PC Gamer<span>2025.10</span></div><div class="t">Project Tal follows in the footsteps of Black Myth: Wukong, but this action-RPG will explore Korean mythology</div><div class="go">기사 보기 ↗</div></a>
+        <a class="pwc rv d1" href="https://gameinformer.com/2025/10/22/action-rpg-project-tal-showcases-korean-mythology-inspired-world-in-gorgeous-new-trailer" target="_blank"><div class="o">Game Informer<span>2025.10</span></div><div class="t">Action RPG Project TAL showcases Korean mythology-inspired world in gorgeous new trailer</div><div class="go">기사 보기 ↗</div></a>
+        <a class="pwc rv d2" href="https://wccftech.com/project-tal-stunning-new-open-world-action-rpg-2027/" target="_blank"><div class="o">Wccftech<span>2025.10</span></div><div class="t">Project TAL is a stunning new open world action RPG slated for 2027</div><div class="go">기사 보기 ↗</div></a>
+        <a class="pwc rv" href="https://www.gematsu.com/2025/10/project-tal-debut-trailer-details-and-screenshots" target="_blank"><div class="o">Gematsu<span>2025.10</span></div><div class="t">Project TAL debut trailer, details, and screenshots</div><div class="go">기사 보기 ↗</div></a>
+        <a class="pwc rv d1" href="https://www.invenglobal.com/articles/19817/wemade-maxs-new-rpg-project-tal-trailer-surpasses-1-million-views-in-3-days" target="_blank"><div class="o">Inven Global<span>2025.10</span></div><div class="t">Wemade Max’s new RPG Project TAL trailer surpasses 1 million views in 3 days</div><div class="go">기사 보기 ↗</div></a>
+        <a class="pwc rv d2" href="https://www.rpgsite.net/news/18795-open-world-action-rpg-project-tal-unveiled-with-announcement-trailer" target="_blank"><div class="o">RPG Site<span>2025.10</span></div><div class="t">Open world action RPG Project TAL unveiled with announcement trailer</div><div class="go">기사 보기 ↗</div></a>
+      </div>
+    </div>
+
+    <div class="road2">
+      <div class="lbl rv">ROAD TO 2027</div>
+      <h3 class="h-l rv d1" style="margin-top:12px;font-size:clamp(28px,3.4vw,46px)">출시까지의 여정</h3>
+      <div class="rd rv">
+        <div><div class="y">2025.05</div><b>‘탈: 디 아케인 랜드’ 첫 공개</b><p>대표 이미지 공개 · 가상 조선 판타지 세계관</p></div>
+        <div><div class="y">2025.10</div><b>‘프로젝트 탈’ 첫 공식 트레일러</b><p>공개 3일 만에 조회 100만 회 · 해외 매체 동시 보도</p></div>
+        <div class="now"><div class="y">2026</div><b>추가 영상 · 글로벌 파트너</b><p>추가 영상 공개와 글로벌 퍼블리싱 파트너 선정 추진 (2026.01 발표)</p></div>
+        <div><div class="y">2027</div><b>PC · 콘솔 글로벌 출시 목표</b><p>위메이드맥스의 첫 AAA 타이틀</p></div>
+      </div>
+    </div>
+
+    <div class="tcta rv">
+      <div><h3>출시 소식을 가장 먼저 받아 보세요</h3><p>새 영상과 출시 소식은 공식 채널에서 가장 먼저 공개됩니다.</p></div>
+      <div class="btns" style="margin-top:0"><button class="btn w" onclick="playV('MaHm2UjbxzY')">▶ 트레일러 다시 보기</button><button class="btn redb" onclick="toast('프로토타입: 출시 알림 신청 폼으로 연결됩니다')">출시 알림 신청</button><a class="btn" href="#press" onclick="fN('tal')">관련 보도자료</a></div>
+    </div>
+    <div class="tsrc">출처: 위메이드맥스 보도자료 및 <a href="https://www.gamemeca.com/view.php?gid=1761150" target="_blank">게임메카(2025.05.07)</a> · <a href="https://www.ddaily.co.kr/page/view/2025102711460429138" target="_blank">디지털데일리(2025.10.27)</a> · <a href="https://www.inews24.com/view/1914853" target="_blank">아이뉴스24(2025.12.05)</a> · <a href="https://www.ddaily.co.kr/page/view/2026011209413040738" target="_blank">디지털데일리(2026.01.12, PC·콘솔 글로벌 개발사 전환)</a> · <a href="https://www.gematsu.com/2025/10/project-tal-debut-trailer-details-and-screenshots" target="_blank">Gematsu(공식 소개문)</a>. ‘출시 알림 신청’은 예시 기능입니다.</div>
   </div>
 </section>
 
@@ -936,7 +1109,7 @@ footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#1
 <!-- CONTACT -->
 <section class="sec alt" id="extracontact">
   <div class="wrap">
-    <div class="center"><div class="lbl rv">CONTACT</div><h2 class="h-l rv d1" style="margin-top:14px" data-i="ch">문의 안내</h2><p class="sub rv d2" data-i="cp">문의 내용에 맞는 담당 창구로 연락해 주시기 바랍니다.</p></div>
+    <div class="center rel"><span class="pin" data-n="10" style="left:0;top:-10px"><span class="tip">문의 창구</span>10</span><div class="lbl rv">CONTACT</div><h2 class="h-l rv d1" style="margin-top:14px" data-i="ch">문의 안내</h2><p class="sub rv d2" data-i="cp">문의 내용에 맞는 담당 창구로 연락해 주시기 바랍니다.</p></div>
     <div class="contacts">
       <div class="ct pr rv"><div class="k">PRESS</div><b>보도 · 취재</b><p>기사 확인, 인터뷰, 취재 요청</p><div class="v">press@madngine.com<small>매드엔진 홍보실</small></div></div>
       <div class="ct rv d1"><div class="k">BUSINESS</div><b>사업 · 제휴</b><p>파트너십, 협업 제안</p><div class="v">info@madngine.com<small>공식 대표 메일</small></div></div>
@@ -994,7 +1167,7 @@ footer.ft{position:relative;overflow:hidden;background:linear-gradient(180deg,#1
     <div class="dp" id="p-find"></div>
     <div class="dp" id="p-road">
       <div class="road">
-        <div class="s"><h5>즉시 · 1주 안<span>QUICK FIX</span></h5><ul><li>공유 미리보기 제목·설명·대표 이미지 설정</li><li>홍보 담당 연락처를 상단 바·보도자료 하단에 표기</li><li>About Us 제목 대비 수정, 첫 화면 영상 제목이 로고와 겹치는 문제 해결</li><li>저작권 연도 통일, 서비스 종료된 Google+ 공유 버튼 삭제</li><li>페이지 언어 ko 설정, 메타 설명·H1·이미지 대체텍스트 입력</li><li>미디어 영상에 제목 표기, ‘Coming soon’ 이미지 정리</li></ul></div>
+        <div class="s"><h5>즉시 · 1주 안<span>QUICK FIX</span></h5><ul><li>공유 미리보기 제목·설명·대표 이미지 설정</li><li>홍보 담당 연락처를 상단 바·보도자료 하단에 표기</li><li>첫 화면에 회사 소개 한 문장 추가, 영상 제목이 로고와 겹치는 문제 해결</li><li>저작권 연도 통일, 서비스 종료된 Google+ 공유 버튼 삭제</li><li>페이지 언어 ko 설정, 메타 설명·H1·이미지 대체텍스트 입력</li><li>미디어 영상에 제목 표기, ‘Coming soon’ 이미지 정리</li></ul></div>
         <div class="s"><h5>1개월 안<span>PRESS ESSENTIALS</span></h5><ul><li>회사 팩트시트 · 위메이드 그룹 관계도 · 기사용 회사 소개 문구</li><li>Press Kit: CI·게임 로고·키아트·경영진 사진·회사 소개서</li><li>게임 4종 정보 시트 (나이트 크로우W·프로젝트 MO 추가)</li><li>연혁·수상 영역 신설</li></ul></div>
         <div class="s"><h5>분기 안<span>NEWSROOM &amp; GLOBAL</span></h5><ul><li>뉴스룸 개편: 카테고리·검색, 원문·사진 ZIP·PDF</li><li>영문 페이지 (프로젝트 탈 해외 보도 대응)</li><li>주소 정리(/webdev2022/ → madngine.com), 구조화 데이터 적용</li></ul></div>
       </div>
@@ -1022,8 +1195,8 @@ function buildStmt(l){stmtEl.innerHTML=STMT[l].split(' ').map(w=>`<span${ACC.inc
 buildStmt('ko');
 
 /* ---------- left indicator (toss-style) ---------- */
-const SC=[['top','HOME'],['about','ABOUT US'],['numbers','NUMBERS'],['group','WEMADE GROUP'],['history','HISTORY'],['game','NIGHT CROWS'],['games','GAME LINEUP'],['tal','PROJECT TAL'],['recruit','RECRUIT'],['press','PRESS RELEASE'],['kit','PRESS KIT'],['media','MEDIA'],['extracontact','CONTACT'],['ft','MADNGINE']];
-const NAVMAP={top:'',about:'about',numbers:'about',group:'about',history:'about',game:'game',games:'game',tal:'game',recruit:'recruit',press:'press',kit:'press',media:'media',extracontact:'extracontact',ft:''};
+const SC=[['top','HOME'],['about','ABOUT US'],['numbers','NUMBERS'],['group','WEMADE GROUP'],['history','HISTORY'],['game','NIGHT CROWS'],['games','GAME LINEUP'],['tal','PROJECT TAL'],['talx','TAL STORY'],['recruit','RECRUIT'],['press','PRESS RELEASE'],['kit','PRESS KIT'],['media','MEDIA'],['extracontact','CONTACT'],['ft','MADNGINE']];
+const NAVMAP={top:'',about:'about',numbers:'about',group:'about',history:'about',game:'game',games:'game',tal:'game',talx:'game',recruit:'recruit',press:'press',kit:'press',media:'media',extracontact:'extracontact',ft:''};
 $('ind').innerHTML=SC.map(([id,l])=>`<a href="#${id}" data-t="${id}"><span>${l}</span></a>`).join('');
 const indA=[...document.querySelectorAll('#ind a')];
 
@@ -1184,7 +1357,7 @@ const F=[
  {n:1,t:'링크를 공유하면 ‘HOME v6’가 뜹니다',p:1,a:['게임 기자','타 업계 기자','방문객'],b:'메인 페이지의 공유용 제목(og:title)이 ‘HOME v6’, 공유 설명문(og:description)은 비어 있습니다. 브라우저 탭 제목은 ‘MADNGINE’ 한 단어이고, 검색 결과용 메타 설명이 없습니다.',f:'공유 제목을 ‘매드엔진 MADNGINE | 나이트 크로우·프로젝트 탈 개발사’로, 설명문과 대표 이미지(프로젝트 탈 키아트)를 설정합니다.',w:'기자가 데스크·동료에게 링크를 보내는 순간이 회사의 첫인상입니다. 메신저·SNS 미리보기가 회사 소개 역할을 합니다.',kp:1,go:'top'},
  {n:2,t:'첫 화면에서 회사가 무엇을 하는지 알 수 없습니다',p:1,a:['타 업계 기자','방문객'],b:'메인 영상 위에 유튜브 영상 제목(‘– Official Announcement & Gameplay Trailer’)이 로고와 겹쳐 보이고, 회사 소개 문장이 없습니다.',f:'영상은 유지하되 ‘나이트 크로우를 만든 RPG 전문 개발사’ 한 문장을 크게 보여 주고, 스크롤하면 신작 정보와 트레일러·Press Kit 버튼이 이어집니다.',w:'게임을 모르는 방문객도 첫 화면 5초 안에 회사를 한 문장으로 설명할 수 있습니다.',go:'top'},
  {n:3,t:'회사 규모를 보여 주는 숫자가 보도자료 본문에만 있습니다',p:2,a:['타 업계 기자','방문객'],b:'임직원 약 450명, 2024년 매출 1,244억 원, 나이트 크로우 누적 매출 약 7,500억 원·이용자 1,400만 명 같은 숫자가 각각 다른 보도자료와 기사에 흩어져 있습니다.',f:'핵심 숫자 6개를 기준 시점과 함께 한 화면에 모읍니다.',w:'경제·IT·노동 분야 기자가 인용할 숫자를 한 번에 찾고, 기준 시점이 함께 있어 잘못 인용될 위험이 줄어듭니다.',go:'about'},
- {n:4,t:'회사 개요가 3줄이고, 위메이드 그룹 내 관계가 보이지 않습니다',p:2,a:['게임 기자','타 업계 기자'],b:'About Us는 설립 연도와 비전 3줄뿐이고, 제목은 배경과 색이 비슷해 거의 보이지 않습니다. 공동대표, 모회사 위메이드맥스, 서비스사 위메이드와의 관계(누가 개발하고 누가 서비스하는지)는 보도자료 본문에서만 확인됩니다.',f:'위메이드 → 위메이드맥스 → 매드엔진 관계도, 회사 팩트시트, 기사 말미용 회사 소개 문구(Boilerplate)와 복사 버튼을 둡니다.',w:'‘개발사 매드엔진 · 서비스사 위메이드’ 표기가 기사마다 정확해지고, 기본 정보 확인 문의가 줄어듭니다.',go:'about'},
+ {n:4,t:'회사 개요가 3줄이고, 위메이드 그룹 내 관계가 보이지 않습니다',p:2,a:['게임 기자','타 업계 기자'],b:'About Us는 설립 연도와 비전을 담은 3줄뿐입니다. 공동대표, 모회사 위메이드맥스, 서비스사 위메이드와의 관계(누가 개발하고 누가 서비스하는지)는 보도자료 본문에서만 확인됩니다.',f:'위메이드 → 위메이드맥스 → 매드엔진 관계도, 회사 팩트시트, 기사 말미용 회사 소개 문구(Boilerplate)와 복사 버튼을 둡니다.',w:'‘개발사 매드엔진 · 서비스사 위메이드’ 표기가 기사마다 정확해지고, 기본 정보 확인 문의가 줄어듭니다.',go:'about'},
  {n:5,t:'연혁과 수상 이력을 볼 곳이 없습니다',p:2,a:['타 업계 기자','방문객'],b:'설립, 나이트 크로우 국내·글로벌 출시, 위메이드맥스 편입, 프로젝트 탈 공개, 벤처천억기업·일자리 으뜸기업 선정, 대통령 표창 같은 성과가 한곳에 정리돼 있지 않습니다.',f:'스크롤에 따라 옆으로 흐르는 연혁 타임라인을 두고, 2027 프로젝트 탈 출시 목표로 마무리합니다.',w:'6년 차 회사의 성장 과정을 한눈에 보여 주고, 기획·인물 기사의 배경 자료가 됩니다.',go:'history'},
  {n:6,t:'게임 정보가 2종뿐이고, 기본 사양이 정리돼 있지 않습니다',p:2,a:['게임 기자','해외 매체','방문객'],b:'메인에는 나이트 크로우와 프로젝트 탈만 있습니다. 발표된 ‘나이트 크로우W’와 ‘프로젝트 MO’는 없고, 게임별 장르·플랫폼·출시 시점·서비스사가 같은 형식으로 정리돼 있지 않습니다.',f:'4개 게임을 같은 형식의 정보 시트로 정리하고, 스크롤에 따라 게임이 하나씩 펼쳐지게 합니다.',w:'라인업 전체로 회사의 성장성을 전달하고, 기자가 사양을 잘못 쓰는 일을 막습니다.',go:'game'},
  {n:7,t:'보도자료가 언론 기사를 옮겨 놓은 형태입니다',p:1,a:['게임 기자','타 업계 기자'],b:'메인에는 최근 3건만 보이고, 목록에는 카테고리·검색이 없습니다. 상세 페이지는 ‘출처: 매일경제(link)’처럼 언론 기사를 옮긴 형태이고, 일부 이미지는 ‘캡처.png’ 같은 화면 캡처입니다. 담당자 연락처도 없습니다.',f:'공식 배포 원문과 고화질 사진 ZIP·PDF, 홍보 담당 연락처를 함께 두고, 카테고리·검색으로 지난 자료를 찾게 합니다.',w:'기자가 공식 자료를 출처로 바로 인용할 수 있고, 다른 언론사 기사를 옮겨 싣는 데 따른 저작권 부담도 줄어듭니다.',go:'press'},
@@ -1207,11 +1380,14 @@ function closeIntro(){$('intro').classList.add('off');}
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeA();closeD();closeV();closeIntro();}});
 
 /* ---------- KO / EN ---------- */
-const EN={h1:'From NIGHT CROWS to Project TAL,<br>MADNGINE — the engine that never stops.',h2:'An RPG studio founded in 2020<br>and a subsidiary of WEMADE MAX',numh:'MADNGINE in numbers',nump:'Key facts about MADNGINE, each with its reference date.',grh:'MADNGINE and the WEMADE Group',grp:'MADNGINE is a subsidiary of WEMADE MAX and the RPG studio of the WEMADE Group. NIGHT CROWS is developed by MADNGINE and published by WEMADE.',hh:'Six years of MADNGINE',nch:'NIGHT CROWS,<br>played by 14 million',ncp:'Developed by MADNGINE and published by WEMADE, NIGHT CROWS is an MMORPG set in medieval Europe that records each player’s growth. Built on Unreal Engine 5 for mobile and PC.',gh:'Four worlds<br>built by MADNGINE',tt1:'After NIGHT CROWS,',talh:'Korean mythology, open world.<br>Project TAL',rh:'Best Job Creation Company,<br>two years in a row',rp:'Recognized by the Ministry of Employment and Labor for fair HR, flexible work and talent development.',ph:'Press releases',pp:'The latest news from MADNGINE. Original releases and images are available in each post.',mh:'Official videos',mp:'Official videos of games developed by MADNGINE.',ch:'Contact',cp:'Please reach out to the right team for your inquiry.',fth:'From NIGHT CROWS to Project TAL,<br>the engine that never stops.'};
+const EN={h1:'From NIGHT CROWS to Project TAL,<br>MADNGINE — the engine that never stops.',h2:'An RPG studio founded in 2020<br>and a subsidiary of WEMADE MAX',numh:'MADNGINE in numbers',nump:'Key facts about MADNGINE, each with its reference date.',grh:'MADNGINE and the WEMADE Group',grp:'MADNGINE is a subsidiary of WEMADE MAX and the RPG studio of the WEMADE Group. NIGHT CROWS is developed by MADNGINE and published by WEMADE.',hh:'Six years of MADNGINE',nch:'NIGHT CROWS,<br>played by 14 million',ncp:'Developed by MADNGINE and published by WEMADE, NIGHT CROWS is an MMORPG set in medieval Europe that records each player’s growth. Built on Unreal Engine 5 for mobile and PC.',gh:'Four worlds<br>built by MADNGINE',tt1:'Beyond medieval Europe,',talh:'A masked fantasy of Joseon<br>has arrived',rh:'Best Job Creation Company,<br>two years in a row',rp:'Recognized by the Ministry of Employment and Labor for fair HR, flexible work and talent development.',ph:'Press releases',pp:'The latest news from MADNGINE. Original releases and images are available in each post.',mh:'Official videos',mp:'Official videos of games developed by MADNGINE.',ch:'Contact',cp:'Please reach out to the right team for your inquiry.',fth:'From NIGHT CROWS to Project TAL,<br>the engine that never stops.'};
 const KO={};document.querySelectorAll('[data-i]').forEach(e=>KO[e.dataset.i]=e.innerHTML);
 const BPK=$('bp').innerHTML,BPE='MADNGINE is an RPG development studio founded in 2020 and a subsidiary of WEMADE MAX. The studio developed NIGHT CROWS, an Unreal Engine 5 MMORPG, and is developing Project TAL, an open-world action RPG inspired by Korean traditional masks and mythology, as well as NIGHT CROWS W and the subculture RPG Project MO.';
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{const l=b.dataset.l;document.querySelectorAll('.lang button').forEach(x=>x.classList.toggle('on',x===b));document.documentElement.lang=l;
  document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;e.innerHTML=(l==='en'&&EN[k])?EN[k]:KO[k];});$('bp').innerHTML=l==='en'?BPE:BPK;buildStmt(l);onScroll();if(l==='en')toast('영문 전환 시연: 주요 문구가 영문으로 바뀝니다');});
+
+/* ---------- TAL spotlight: muted trailer loads when visible (web only) ---------- */
+(function(){const t=document.getElementById('tvid');if(!t||isFile)return;const ob=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&!t.querySelector('iframe')){const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/MaHm2UjbxzY?autoplay=1&mute=1&loop=1&playlist=MaHm2UjbxzY&controls=0&modestbranding=1&playsinline=1&rel=0&start=40';f.allow='autoplay; encrypted-media';f.title='Project TAL trailer';t.prepend(f);ob.disconnect();}})},{threshold:.25});ob.observe(t);})();
 
 /* ---------- deep link: #review-N opens that review item, #report opens summary ---------- */
 function openFromHash(){const h=location.hash,m=h.match(/^#review-(\d+)$/);if(m){closeIntro();openD('find',m[1]);}else if(h==='#report'){closeIntro();openD('sum');}else if(h.length>1&&document.getElementById(h.slice(1))){closeIntro();}}
